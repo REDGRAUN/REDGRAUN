@@ -1,0 +1,91 @@
+<svg width="840" height="440" viewBox="0 0 840 440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f0a" />
+      <stop offset="100%" stop-color="#051005" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    text, tspan {
+      font-family: Consolas, 'SF Mono', Menlo, Monaco, 'Ubuntu Mono', monospace;
+    }
+    .ascii { 
+      white-space: pre; 
+      fill: #00ff00; 
+      font-size: 20px; 
+      font-weight: bold; 
+    }
+    .title   { fill: #00ff00; font-size: 16px; font-weight: bold; }
+    .divider { fill: #ffffff; font-size: 16px; }
+    .key     { fill: #00ff95; font-size: 16px; }
+    .dots    { fill: #616e7f; font-size: 16px; }
+    .value   { fill: #64edff; font-size: 16px; }
+  </style>
+
+  <rect width="100%" height="100%" fill="url(#bg-gradient)" rx="10" stroke="#1f3b1f" stroke-width="2" />
+  <rect width="100%" height="100%" fill="none" rx="10" stroke="#00ff00" stroke-width="1" opacity="0.1" />
+
+  <g>
+    
+    <text x="40" y="60" class="ascii">
+      <tspan x="40" dy="0">RRRRRRRRRRRRRRRRRRRRR</tspan>
+      <tspan x="40" dy="22">  RRRRRRRRRRRRRRRRRRRRR</tspan>
+      <tspan x="40" dy="22">    RRRRRRRRRRRRRRRRRRRRR</tspan>
+      <tspan x="40" dy="22">      RRRRR       RRRRRRR</tspan>
+      <tspan x="40" dy="22">      RRRRR       RRRRRRR</tspan>
+      <tspan x="40" dy="22">      RRRRR       RRRRRRR</tspan>
+      <tspan x="40" dy="22">      RRRRR       RRRRRRR</tspan>
+      <tspan x="40" dy="22">      RRRRR      RRRRRRR </tspan>
+      <tspan x="40" dy="22">      RRRRRRRRRRRRRRRRR  </tspan>
+      <tspan x="40" dy="22">      RRRRRRRRRRRRRRR    </tspan>
+      <tspan x="40" dy="22">      RRRRR    RRRRRR    </tspan>
+      <tspan x="40" dy="22">      RRRRR      RRRRRR  </tspan>
+      <tspan x="40" dy="22">      RRRRR        RRRRRR</tspan>
+      <tspan x="40" dy="22">      RRRRR          RRRRR</tspan>
+      <tspan x="40" dy="22">      RRRRR            RRRRR</tspan>
+    </text>
+
+    <text x="410" y="75">
+      
+      <tspan x="410" dy="0" class="title">redgraun</tspan><tspan class="divider">@</tspan><tspan class="title">github</tspan>
+
+      <tspan x="410" dy="25" class="divider">──────────────────────────────────────────</tspan>
+      
+      <tspan x="410" dy="35" class="key">OS</tspan>
+      <tspan class="dots">................</tspan>
+      <tspan class="value">Life OS</tspan>
+
+      <tspan x="410" dy="28" class="key">Host</tspan>
+      <tspan class="dots">..............</tspan>
+      <tspan class="value">GitHub Global Network</tspan>
+
+      <tspan x="410" dy="28" class="key">Organization</tspan>
+      <tspan class="dots">......</tspan>
+      <tspan class="value">RV Group</tspan>
+
+      <tspan x="410" dy="28" class="key">Project</tspan>
+      <tspan class="dots">...........</tspan>
+      <tspan class="value">Relay, SWD</tspan>
+
+      <tspan x="410" dy="28" class="key">Tools</tspan>
+      <tspan class="dots">.............</tspan>
+      <tspan class="value">Notepad</tspan>
+
+      <tspan x="410" dy="28" class="key">Status</tspan>
+      <tspan class="dots">............</tspan>
+      <tspan class="value">Hello Cruel World</tspan>
+
+      <tspan x="410" dy="35" class="divider">──────────────────────────────────────────</tspan>
+      
+      <tspan x="410" dy="35" class="key">Telegram</tspan>
+      <tspan class="dots">..........</tspan>
+      <tspan class="value">@redgraun_host</tspan>
+
+      <tspan x="410" dy="28" class="key">Site</tspan>
+      <tspan class="dots">..............</tspan>
+      <tspan class="value">https://redgraun.ru</tspan>
+
+    </text>
+  </g>
+</svg>
